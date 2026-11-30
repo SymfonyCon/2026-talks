@@ -930,7 +930,7 @@ Rather than treating the Messenger component as a uniform high-level abstraction
 The goal is to give you a clear, technically grounded way to evaluate queue transports in Symfony-based systems and to avoid assumptions that do not hold once the system reaches production.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://speakerdeck.com/oskarbarcz/handout)  
 ~~Video~~  
 ~~Blog post~~
 
