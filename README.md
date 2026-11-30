@@ -952,7 +952,7 @@ This talk is about the review process that matches modern realities. Who reviews
 Drawn from our discovery interviews with multiple PHP teams, from Symfony agencies to a 2,000-engineer group, and from how we run review in Upsun ourselves. You leave with a review guidelines that you can start applying in your next development cycle.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://drive.google.com/file/d/1aDkYRo-kHL39xusB3OqnOiy0zRSsvChq/view)  
 ~~Video~~  
 ~~Blog post~~
 
