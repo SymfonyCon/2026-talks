@@ -354,7 +354,7 @@ Because in the end, the surprising thing isn't that a mobile application can be 
 (PS: No PHP developer was harmed, or forced to learn Swift, during the preparation of this talk.)</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://bludevon.com/slides/symfonycon-warsaw-2026/index.html)  
 ~~Video~~  
 [Blog post](https://bludevon.com/symfonycon-warsaw-2026)  
 [Code](https://github.com/feymo/symfonycon-remit-demo)  
