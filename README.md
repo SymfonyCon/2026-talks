@@ -63,7 +63,7 @@ By [Robin Chalas](https://connect.symfony.com/profile/chalas_r)
 Let’s look at OWASP LLM05 and how "Improper Output Handling" affects web security. Therefore, let's discuss examples of how safe inputs can trick models, leading to vulnerabilities such as XSS and injection attacks. By the end, you’ll learn how to be "professionally pessimistic" for AI. You’ll see how to sanitize LLM data, safely render Markdown, and manage AI-generated content. Let's approach technology with caution, I look forward to exploring this with you! ❤️</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://speakerdeck.com/leichteckig/symfony-schwering-dangerous-reactivity)  
 ~~Video~~  
 ~~Blog post~~
 
