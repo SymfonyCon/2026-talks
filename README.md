@@ -790,7 +790,7 @@ To demonstrate the concept, I'll introduce AtomicAssetsBundle, an open-source bu
 Whether you're building a design system or simply want a cleaner way to organize your frontend code, you'll leave with practical ideas for creating truly self-contained Symfony components.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://speakerdeck.com/mkrauser/beyond-html)  
 ~~Video~~  
 ~~Blog post~~
 
