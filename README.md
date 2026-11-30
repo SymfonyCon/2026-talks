@@ -975,7 +975,7 @@ This talk is about adding that capability without giving up the model. I've spen
 I'll show what that makes possible, what each step really costs, and why the runtimes that ask you to rewrite your code will stay niche while this one becomes normal.</dd>
 </dl>
 
-~~Slides~~  
+[Slides & demo code](https://github.com/nicolas-grekas/frankenphp-background-workers-warsaw2026)  
 ~~Video~~  
 ~~Blog post~~
 
