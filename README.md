@@ -816,7 +816,7 @@ These technologies increased my comprehension from 30% to 90-100% in meetings, e
 I'll demonstrate how accessibility features benefit everyone (subtitles in noisy environments, text communication for time zones, searchable captions), and provide three concrete actions developers can take tomorrow to make technology more inclusive. Every developer choice either includes or excludes 15% of users. Choose inclusion.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://speakerdeck.com/ralt/symfonycon-2026-florian-from-30-to-100-fifteen-years-of-hearing-loss-and-tech)  
 ~~Video~~  
 ~~Blog post~~
 
