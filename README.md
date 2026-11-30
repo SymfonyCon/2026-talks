@@ -856,7 +856,7 @@ _✍ blog not found_
 This is a mostly non-technical talk, rather centered around mental health.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://speakerdeck.com/xosofox/2026-11-27-you-are-not-a-machine-sfcon-warsaw-talk)  
 ~~Video~~  
 ~~Blog post~~
 
