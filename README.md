@@ -137,9 +137,10 @@ And why stop there? We can also expose tools that let them act directly on the f
 This is exactly what AG-UI, a new protocol for agent-to-frontend communication, is designed for. In this talk, we'll explore a small PHP implementation of it, and see what it takes to give our agents new ways to interact with users and with our applications themselves.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://github.com/WebMamba/symfony-con-2026/blob/main/slides-export.pdf)  
 ~~Video~~  
-~~Blog post~~
+~~Blog post~~  
+[Demo code](https://github.com/WebMamba/demo-ag-ui)
 
 By [Matheo Daninos](https://connect.symfony.com/profile/mathdns)  
 💻 on [![github](icon/github.svg) @WebMamba](https://github.com/WebMamba)  
