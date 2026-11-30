@@ -258,7 +258,7 @@ It can now. Attributes, backed enums, property hooks, asymmetric visibility, nat
 We take one realistic entity, too many lines of accessors and primitives, and refactor it live on the slides: final classes, no setters, enums, typed identifiers, embedded value objects, custom DBAL types that register themselves. Same database schema at the end. No migration. Considerably less code.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://derrabus.de/talks/final-class-entity.pdf)  
 ~~Video~~  
 ~~Blog post~~
 
