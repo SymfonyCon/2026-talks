@@ -40,7 +40,7 @@ Symfony 7.3 redesigned commands to be simpler, more powerful and more expressive
 Come see what modern Symfony commands look like today, and how standalone CLI applications finally become first-class citizens of the framework.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://speakerdeck.com/chalasr/web-less-console)  
 ~~Video~~  
 ~~Blog post~~
 
