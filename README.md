@@ -322,9 +322,10 @@ Each "magic" behavior of the Form component has a story behind it: a problem it 
 Whether you love forms or avoid them, you'll leave this session reading the Form component like an open book rather than a spellbook.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://wedgesama.github.io/form-symfony-con-2026/)  
 ~~Video~~  
-~~Blog post~~
+~~Blog post~~  
+[Code](https://github.com/WedgeSama/form-symfony-con-2026-code)
 
 By [Benjamin Georgeault](https://connect.symfony.com/profile/wedgesama)  
 💻 on [![github](icon/github.svg) @WedgeSama](https://github.com/WedgeSama)
