@@ -723,9 +723,10 @@ You'll learn what Mate is, the principles behind it, and how it gives coding age
 There will be a live demo, and I'll be honest about the wrong turns along the way.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://johanneswachter.dev/symfony-mate-warsaw/)  
 ~~Video~~  
-~~Blog post~~
+[Blog post](https://johanneswachter.dev/blog/mate-journey)  
+[Demo code](https://github.com/wachterjohannes/symfony-mate-warsaw)
 
 By [Johannes Wachter](https://connect.symfony.com/profile/wjohannes)  
 💻 on [![github](icon/github.svg) @wachterjohannes](https://github.com/wachterjohannes)  
