@@ -975,9 +975,10 @@ This talk is about adding that capability without giving up the model. I've spen
 I'll show what that makes possible, what each step really costs, and why the runtimes that ask you to rewrite your code will stay niche while this one becomes normal.</dd>
 </dl>
 
-[Slides & demo code](https://github.com/nicolas-grekas/frankenphp-background-workers-warsaw2026)  
+[Slides](https://live.symfony.com/wikipedia/talk)  
 ~~Video~~  
-~~Blog post~~
+~~Blog post~~  
+[Demo code](https://github.com/nicolas-grekas/frankenphp-background-workers-warsaw2026) · [Live demo](https://live.symfony.com/wikipedia/)
 
 By [Nicolas Grekas](https://connect.symfony.com/profile/nicolas-grekas)  
 💻 on [![github](icon/github.svg) @nicolas-grekas](https://github.com/nicolas-grekas)  <sup>[💚](https://github.com/sponsors/nicolas-grekas)</sup>  
