@@ -379,7 +379,7 @@ We built a proof of concept with Symfony's JsonStreamer to see if it was as fast
 This talk is an honest account of that journey: the challenges, what we learned, and how it could apply to your application as well.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://speakerdeck.com/garypegeot/from-serializer-to-jsonstreamer-the-debrief)  
 ~~Video~~  
 ~~Blog post~~
 
