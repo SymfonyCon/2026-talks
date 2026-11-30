@@ -396,7 +396,7 @@ _✍ blog not found_
 Following one small function from concept to production, we'll uncover everything these platforms fail to provide, and how to fix it. Because while the tools change, the core problem-solving doesn't.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://github.com/llupa/talks/blob/main/SymfonyCon-2026-When-Vibes-Meet-Reality.pdf)  
 ~~Video~~  
 ~~Blog post~~
 
