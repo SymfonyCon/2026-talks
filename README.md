@@ -417,9 +417,9 @@ By [Stiven Llupa](https://connect.symfony.com/profile/sllupa)
   <dd>When a coding agent writes code, your CI becomes its definition of done, and anything your checks cannot see can pass as finished. This talk introduces harness engineering for existing Symfony applications. It covers turning tools like PHPStan and deptrac into feedback an agent can act on, adding custom architecture rules for controllers, and enforcing them on legacy code with a baseline ratchet.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://speakerdeck.com/dazz/green-is-not-done)  
 ~~Video~~  
-~~Blog post~~
+[Blog post](https://blog.dazzlog.de/posts/2026-11-26_green-is-not-done/)
 
 By [Anne-Julia Seitz](https://connect.symfony.com/profile/dazs)  
 💻 on [![github](icon/github.svg) @dazz](https://github.com/dazz)  
