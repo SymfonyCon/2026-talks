@@ -188,7 +188,7 @@ This is the story of how a hobby flight logger outgrew its schema, and what even
 And if your parents holidayed in Yugoslavia too, you're in the right room.</dd>
 </dl>
 
-~~Slides~~  
+[Slides](https://speakerdeck.com/super_marek/mastering-event-sourcing-symfonycon-warsaw)
 ~~Video~~  
 ~~Blog post~~
 
