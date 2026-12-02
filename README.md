@@ -11,6 +11,10 @@
 
 #### Blog post & videos about the event <sup>[[add link]](https://github.com/SymfonyCon/2026-talks/edit/main/README.md)</sup>
 
+- [Les-Tilleuls.coop/blog](https://les-tilleuls.coop/blog/symfonycon-warsaw-2026-retour) <sup>[![rss](icon/rss.svg)](https://les-tilleuls.coop/feed.xml)</sup>  
+
+- 
+
 ---
 
 ## Keynote
