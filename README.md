@@ -18,7 +18,7 @@
 ## Keynote
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1278)  
 ~~Blog post~~
 
 By [Fabien Potencier](https://connect.symfony.com/profile/fabpot)  
@@ -43,7 +43,7 @@ Come see what modern Symfony commands look like today, and how standalone CLI ap
 </dl>
 
 [Slides](https://speakerdeck.com/chalasr/web-less-console)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1280)  
 ~~Blog post~~
 
 By [Robin Chalas](https://connect.symfony.com/profile/chalas_r)  
@@ -66,7 +66,7 @@ Let’s look at OWASP LLM05 and how "Improper Output Handling" affects web secur
 </dl>
 
 [Slides](https://speakerdeck.com/leichteckig/symfony-schwering-dangerous-reactivity)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1273)  
 ~~Blog post~~
 
 By [Ramona Schwering](https://connect.symfony.com/profile/leichteckig)  
@@ -92,7 +92,7 @@ After a tour of the tool, I'll take you from an everyday example to a Doom-style
 </dl>
 
 [Slides](https://speakerdeck.com/guikingone/elephc-pedal-to-the-metal-symfonycon-2026)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1292)  
 ~~Blog post~~  
 [elephc · PHP to
 native assembly](https://elephc.dev/)
@@ -113,7 +113,7 @@ By [Guillaume Loulier](https://connect.symfony.com/profile/guikingone)
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1284)  
 ~~Blog post~~
 
 By [Christopher Hertel](https://connect.symfony.com/profile/chertel)  
@@ -140,7 +140,7 @@ This is exactly what AG-UI, a new protocol for agent-to-frontend communication, 
 </dl>
 
 [Slides](https://github.com/WebMamba/symfony-con-2026/blob/main/slides-export.pdf)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1302)  
 ~~Blog post~~  
 [Demo code](https://github.com/WebMamba/demo-ag-ui)
 
@@ -167,7 +167,7 @@ You will learn how to design a testing strategy that gives confidence without sa
 </dl>
 
 [Slides](https://imenezzine.github.io/symfony-con-warsaw-2026/)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1304)  
 ~~Blog post~~
 
 By [Imen Ezzine](https://connect.symfony.com/profile/imen-ezzine)  
@@ -192,7 +192,7 @@ And if your parents holidayed in Yugoslavia too, you're in the right room.</dd>
 </dl>
 
 [Slides](https://speakerdeck.com/super_marek/mastering-event-sourcing-symfonycon-warsaw)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1299)  
 ~~Blog post~~
 
 By [Marek Matulka](https://connect.symfony.com/profile/super_marek)  
@@ -216,7 +216,7 @@ We'll build them live and weigh them honestly: what saturates the context, what 
 </dl>
 
 [Slides](https://soyuka.me/talks/symfonycon-2026/)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1291)  
 ~~Blog post~~
 
 By [Antoine Bluchet](https://connect.symfony.com/profile/soyuka)  
@@ -237,7 +237,7 @@ By [Antoine Bluchet](https://connect.symfony.com/profile/soyuka)
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1307)  
 ~~Blog post~~
 
 By [Clément Bertillon](https://connect.symfony.com/profile/skigun)  
@@ -262,7 +262,7 @@ We take one realistic entity, too many lines of accessors and primitives, and re
 </dl>
 
 [Slides](https://derrabus.de/talks/final-class-entity.pdf)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1286)  
 ~~Blog post~~
 
 By [Alexander M. Turek](https://connect.symfony.com/profile/derrabus)  
@@ -290,7 +290,7 @@ You'll walk away knowing how to stream data as it's produced, power live interfa
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1274)  
 ~~Blog post~~
 
 By [Mathias Arlaud](https://connect.symfony.com/profile/mtarld)  
@@ -326,7 +326,7 @@ Whether you love forms or avoid them, you'll leave this session reading the Form
 </dl>
 
 [Slides](https://wedgesama.github.io/form-symfony-con-2026/)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1308)  
 ~~Blog post~~  
 [Code](https://github.com/WedgeSama/form-symfony-con-2026-code)
 
@@ -357,7 +357,7 @@ Because in the end, the surprising thing isn't that a mobile application can be 
 </dl>
 
 [Slides](https://bludevon.com/slides/symfonycon-warsaw-2026/index.html)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1277)  
 [Blog post](https://bludevon.com/symfonycon-warsaw-2026)  
 [Code](https://github.com/feymo/symfonycon-remit-demo)  
 [Live demo](https://sfcon26.bludevon.com/expenses)
@@ -382,7 +382,7 @@ This talk is an honest account of that journey: the challenges, what we learned,
 </dl>
 
 [Slides](https://speakerdeck.com/garypegeot/from-serializer-to-jsonstreamer-the-debrief)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1300)  
 ~~Blog post~~
 
 By [Gary PEGEOT](https://connect.symfony.com/profile/gary-p)  
@@ -401,7 +401,7 @@ Following one small function from concept to production, we'll uncover everythin
 </dl>
 
 [Slides](https://github.com/llupa/talks/blob/main/SymfonyCon-2026-When-Vibes-Meet-Reality.pdf)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1303)  
 ~~Blog post~~
 
 By [Stiven Llupa](https://connect.symfony.com/profile/sllupa)  
@@ -420,7 +420,7 @@ By [Stiven Llupa](https://connect.symfony.com/profile/sllupa)
 </dl>
 
 [Slides](https://speakerdeck.com/dazz/green-is-not-done)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1305)  
 [Blog post](https://blog.dazzlog.de/posts/2026-11-26_green-is-not-done/)
 
 By [Anne-Julia Seitz](https://connect.symfony.com/profile/dazs)  
@@ -440,7 +440,7 @@ By [Anne-Julia Seitz](https://connect.symfony.com/profile/dazs)
 </dl>
 
 [Slides](https://akrabat.com/wp-content/uploads/2026-11-26_SymfonyCon_OWASP-API-Top-10.pdf)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1271)  
 ~~Blog post~~
 
 By [Rob Allen](https://connect.symfony.com/profile/akrabat)  
@@ -467,7 +467,7 @@ Through one application and three live demonstrations, you will see how this mod
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1282)  
 ~~Blog post~~
 
 By [Simon André](https://connect.symfony.com/profile/simonandre)  
@@ -493,7 +493,7 @@ We’ll provide concrete tips and best practices for keeping your own supply cha
 </dl>
 
 [Slides](https://naderman.de/slippy/slides/2026-11-26-SymfonyCon-2026-Warsaw-Composer-and-Packagist-Supply-Chain-Security-Report-from-the-trenches.pdf)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1276)  
 ~~Blog post~~
 
 By [Jordi Boggiano](https://connect.symfony.com/profile/seldaek)  
@@ -524,7 +524,7 @@ Are you aware of how your daily common language may exclude certain people or gr
 </dl>
 
 [Slides](https://speakerdeck.com/skoop/inclusive-workplace)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1272)  
 ~~Blog post~~
 
 By [Stefan Koopmanschap](https://connect.symfony.com/profile/skoop)  
@@ -550,7 +550,7 @@ Join me during this talk to discover all the new features in this latest release
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1294)  
 ~~Blog post~~
 
 By [Kévin Dunglas](https://connect.symfony.com/profile/dunglas)  
@@ -577,7 +577,7 @@ I've been using this system for a year now. It has grown, like I have. I will sh
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1275)  
 ~~Blog post~~
 
 By [Timo Bakx](https://connect.symfony.com/profile/timobakx)  
@@ -600,7 +600,7 @@ Every team has a coding agent that ships great code on someone's laptop, and tha
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1310)  
 ~~Blog post~~
 
 By [Jonas Kröger](https://connect.symfony.com/profile/devicezero)  
@@ -625,7 +625,7 @@ We will reflect on lessons learned, share advice for other projects and the wide
 </dl>
 
 [Slides](https://speakerdeck.com/edorian/fixing-php2shell-symfonycon-warsaw-2026)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1312)  
 ~~Blog post~~
 
 By [Volker Dusch](https://connect.symfony.com/profile/edorian)  
@@ -647,7 +647,7 @@ We will see how to implement client-side field encryption with Doctrine and a ke
 
 [Slides](https://jerome.tamarelle.net/slides/2026-11-27-SymfonyCon-Warsaw-Queryable-Encryption-with-Doctrine.pdf)  
 [PostgreSQL demo](https://github.com/GromNaN/symfony-demo/tree/symfonycon-2026-encryption-postgres) · [MongoDB demo](https://github.com/GromNaN/symfony-demo/tree/symfonycon-2026-encryption-mongodb)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1289)  
 ~~Blog post~~
 
 By [Jérôme Tamarelle](https://connect.symfony.com/profile/gromnan)  
@@ -670,7 +670,7 @@ At Upsun, I don't decide what gets built. I'm the one who has to explain it afte
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1297)  
 ~~Blog post~~
 
 By [Greg Qualls](https://connect.symfony.com/profile/gregqualls)  
@@ -706,7 +706,7 @@ Attendees will leave with a practical framework for deciding when to stay with a
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1309)  
 ~~Blog post~~
 
 By [Gracjan Józefczyk](https://connect.symfony.com/profile/gracjanjozefczyk)  
@@ -728,7 +728,7 @@ There will be a live demo, and I'll be honest about the wrong turns along the wa
 </dl>
 
 [Slides](https://johanneswachter.dev/symfony-mate-warsaw/)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1301)  
 [Blog post](https://johanneswachter.dev/blog/mate-journey)  
 [Demo code](https://github.com/wachterjohannes/symfony-mate-warsaw)
 
@@ -751,7 +751,7 @@ We will explore the building blocks that connect these responsibilities into a w
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1298)  
 ~~Blog post~~
 
 By [Elie Auvray](https://connect.symfony.com/profile/elieauvray)  
@@ -768,7 +768,7 @@ _✍ blog not found_
 </dl>
 
 [Slides](http://youconix.nl/calling_the_symfony_container_from_legacy_code.odp)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1285)  
 ~~Blog post~~
 
 By [Rachelle Scheijen](https://connect.symfony.com/profile/youconix)  
@@ -795,7 +795,7 @@ Whether you're building a design system or simply want a cleaner way to organize
 </dl>
 
 [Slides](https://speakerdeck.com/mkrauser/beyond-html)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1306)  
 ~~Blog post~~
 
 By [Matthias Krauser](https://connect.symfony.com/profile/mkrauser)  
@@ -819,7 +819,7 @@ I'll demonstrate how accessibility features benefit everyone (subtitles in noisy
 </dl>
 
 [Slides](https://speakerdeck.com/ralt/symfonycon-2026-florian-from-30-to-100-fifteen-years-of-hearing-loss-and-tech)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1287)  
 ~~Blog post~~
 
 By [Florian Margaine](https://connect.symfony.com/profile/ralt)  
@@ -841,7 +841,7 @@ We finished at 1.8 seconds. You'll leave with a method for diagnosing your own c
 </dl>
 
 [Slides](https://rjanot.github.io/cold-start-autopsy-symfonycon-2026)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1281)  
 ~~Blog post~~
 
 By [Rémi JANOT](https://connect.symfony.com/profile/rjanot)  
@@ -861,7 +861,7 @@ This is a mostly non-technical talk, rather centered around mental health.</dd>
 </dl>
 
 [Slides](https://speakerdeck.com/xosofox/2026-11-27-you-are-not-a-machine-sfcon-warsaw-talk)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1288)  
 ~~Blog post~~
 
 By [Peter Dietrich](https://connect.symfony.com/profile/xosofox)  
@@ -888,7 +888,7 @@ No prior Symfony experience needed.</dd>
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1311)  
 ~~Blog post~~
 
 By [Vincent Robert](https://connect.symfony.com/profile/vrobert78)  
@@ -909,7 +909,7 @@ We finish by looking forward: what PHP's type system could still gain, what each
 </dl>
 
 ~~Slides~~  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1283)  
 ~~Blog post~~
 
 By [Gina Banyard](https://connect.symfony.com/profile/girgias)  
@@ -935,7 +935,7 @@ The goal is to give you a clear, technically grounded way to evaluate queue tran
 </dl>
 
 [Slides](https://speakerdeck.com/oskarbarcz/handout)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1295)  
 ~~Blog post~~
 
 By [Oskar Barcz](https://connect.symfony.com/profile/oskarbarcz)  
@@ -957,7 +957,7 @@ Drawn from our discovery interviews with multiple PHP teams, from Symfony agenci
 </dl>
 
 [Slides](https://drive.google.com/file/d/1aDkYRo-kHL39xusB3OqnOiy0zRSsvChq/view)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1296)  
 ~~Blog post~~
 
 By [Kateryna Dvornichenko](https://connect.symfony.com/profile/kateryna_dvornochenko)  
@@ -980,7 +980,7 @@ I'll show what that makes possible, what each step really costs, and why the run
 </dl>
 
 [Slides](https://live.symfony.com/wikipedia/talk)  
-~~Video~~  
+[Video](https://live.symfony.com/account/replay/video/1279)  
 ~~Blog post~~  
 [Demo code](https://github.com/nicolas-grekas/frankenphp-background-workers-warsaw2026) · [Live demo](https://live.symfony.com/wikipedia/)
 
