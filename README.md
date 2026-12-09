@@ -729,7 +729,7 @@ There will be a live demo, and I'll be honest about the wrong turns along the wa
 
 [Slides](https://johanneswachter.dev/symfony-mate-warsaw/)  
 [Video](https://live.symfony.com/account/replay/video/1301)  
-[Blog post](https://johanneswachter.dev/blog/mate-journey)  
+[Blog post ¹](https://johanneswachter.dev/blog/mate-journey) & [Blog post ²](https://johanneswachter.dev/blog/symfonycon-warsaw-from-the-audience-to-the-table/)  
 [Demo code](https://github.com/wachterjohannes/symfony-mate-warsaw)
 
 By [Johannes Wachter](https://connect.symfony.com/profile/wjohannes)  
